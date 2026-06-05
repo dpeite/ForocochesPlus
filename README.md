@@ -2,10 +2,13 @@
 
 > Extensión de navegador para filtrar hilos en [Forocoches](https://forocoches.com) por palabras clave o usuarios, con personalización por subforo y modos rápidos globales.
 
-![Versión](https://img.shields.io/badge/versión-1.1.3-blue)
+![Versión](https://img.shields.io/badge/versión-1.1.4-blue)
 ![Chrome MV3](https://img.shields.io/badge/Chrome-MV3-green)
 ![Firefox MV2](https://img.shields.io/badge/Firefox-MV2-orange)
 ![WXT](https://img.shields.io/badge/WXT-framework-purple)
+
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-instalar-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/forocoches+/nodigocfhjkcjkkmcmbfcglgibimgpap)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox%20Add--ons-instalar-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/es-ES/firefox/addon/forocoches_plus/)
 
 ---
 
@@ -92,7 +95,8 @@ Los filtros se sincronizan automáticamente entre tus dispositivos usando `stora
 
 ### Desde las tiendas oficiales
 
-> _[Próximamente en Chrome Web Store y Firefox Add-ons]_
+- **Chrome / Edge / Opera / Brave / navegadores Chromium** — [Chrome Web Store](https://chromewebstore.google.com/detail/forocoches+/nodigocfhjkcjkkmcmbfcglgibimgpap)
+- **Firefox** — [Firefox Add-ons](https://addons.mozilla.org/es-ES/firefox/addon/forocoches_plus/)
 
 ### Desde el código fuente
 

@@ -5,7 +5,7 @@ export default defineConfig({
     manifest: {
         name: 'Forocoches+',
         short_name: 'Forocoches+',
-        version: '1.1.3',
+        version: '1.1.4',
         description: 'Bloquea los hilos que no te interesen de cualquier subforo de Forocoches.',
         permissions: [
             'storage',
