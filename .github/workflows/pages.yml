@@ -1,8 +1,8 @@
 name: Deploy landing to GitHub Pages
 
-# Publica la carpeta `site/` en GitHub Pages.
-# Se ejecuta al hacer push a `main` cuando cambia algo dentro de `site/`,
-# y también se puede lanzar a mano desde la pestaña Actions.
+# Publishes the `site/` folder to GitHub Pages.
+# Runs on push to `main` when something inside `site/` changes,
+# and can also be triggered manually from the Actions tab.
 
 on:
   push:
@@ -17,7 +17,7 @@ permissions:
   pages: write
   id-token: write
 
-# Evita despliegues solapados; deja terminar el que está en curso.
+# Avoid overlapping deploys; let the in-progress one finish.
 concurrency:
   group: pages
   cancel-in-progress: false
